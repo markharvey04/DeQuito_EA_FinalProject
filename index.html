@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barangay Connect | Enterprise Architecture</title>
+    
+    <!-- 1. Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- 2. FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- 3. CSS Link -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- 4. PDF Generation Library (jsPDF) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="brand">
+            <div class="logo-icon"><i class="fa-solid fa-landmark"></i></div>
+            <div>
+                <h1>Barangay Connect</h1>
+                <p>Enterprise Architecture</p>
+            </div>
+        </div>
+        <nav>
+            <button onclick="showSection('home')" class="nav-btn active" id="btn-home">Strategy</button>
+            <button onclick="showSection('architecture')" class="nav-btn" id="btn-arch">Architecture</button>
+            <button onclick="showSection('systems')" class="nav-btn" id="btn-sys">Systems Demo</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. STRATEGY SECTION -->
+        <section id="home" class="section active">
+            
+            <div class="hero-card fade-in">
+                <h2>Strategic Direction</h2>
+                <p>Aligning IT investments with business resources & community goals.</p>
+            </div>
+
+            <!-- EA Benefits -->
+            <h3 class="section-label fade-in delay-1">Why Enterprise Architecture?</h3>
+            <div class="benefits-grid">
+                <div class="card benefit-card fade-in delay-1">
+                    <div class="icon-circle"><i class="fa-solid fa-handshake"></i></div>
+                    <h3>Improve Collaboration</h3>
+                    <p>Aligns organization and IT teams to meet community needs through shared frameworks.</p>
+                </div>
+                <div class="card benefit-card fade-in delay-2">
+                    <div class="icon-circle"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Reduce IT Costs</h3>
+                    <p>Standardizes infrastructure and removes unnecessary applications to optimize tech spending.</p>
+                </div>
+                <div class="card benefit-card fade-in delay-3">
+                    <div class="icon-circle"><i class="fa-solid fa-compass"></i></div>
+                    <h3>Align Strategy</h3>
+                    <p>Creates a roadmap to ensure IT investments directly support the Barangay's future state.</p>
+                </div>
+            </div>
+            
+            <!-- VMGO Grid -->
+            <h3 class="section-label fade-in delay-2">VMGO Framework</h3>
+            <div class="grid-container">
+                <div class="card hover-card fade-in delay-2">
+                    <div class="card-header-icon"><i class="fa-solid fa-eye"></i></div>
+                    <h3>Vision</h3>
+                    <p>To build a safe, progressive, and united community where every resident can thrive.</p>
+                    <small><strong>Governance:</strong> Ensures decisions align with long-term aspirations.</small>
+                </div>
+                <div class="card hover-card fade-in delay-3">
+                    <div class="card-header-icon"><i class="fa-solid fa-rocket"></i></div>
+                    <h3>Mission</h3>
+                    <p>To deliver transparent and responsive public service that promotes welfare, peace, and development.</p>
+                    <small><strong>Governance:</strong> Sets rules for consistent service delivery.</small>
+                </div>
+                <div class="card hover-card fade-in delay-4">
+                    <div class="card-header-icon"><i class="fa-solid fa-bullseye"></i></div>
+                    <h3>Goals</h3>
+                    <ul class="clean-list">
+                        <li>Ensure efficient delivery of basic services.</li>
+                        <li>Promote peace, order, and participation.</li>
+                        <li>Support sustainable livelihood programs.</li>
+                    </ul>
+                </div>
+                <div class="card hover-card fade-in delay-5">
+                    <div class="card-header-icon"><i class="fa-solid fa-list-check"></i></div>
+                    <h3>Objectives</h3>
+                    <ul class="clean-list">
+                        <li>Implement clear processes for public assistance.</li>
+                        <li>Strengthen safety & health programs.</li>
+                        <li>Monitor projects for continuous improvement.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Strategic Context -->
+            <h3 class="section-label fade-in delay-3">Implementation Plan</h3>
+            <div class="strategy-grid">
+                <div class="card highlight-card fade-in delay-4">
+                    <h3><i class="fa-solid fa-briefcase"></i> Strategic Role</h3>
+                    <p><strong>Business Alignment:</strong> EA ensures that IT investments directly support the barangay's goals. This guarantees that technological solutions are not just "modern," but actually useful.</p>
+                </div>
+                <div class="card challenge-card fade-in delay-5">
+                    <h3><i class="fa-solid fa-triangle-exclamation"></i> The Challenge</h3>
+                    <p><strong>Resistance to Change:</strong> Employees may be hesitant to adopt new systems due to habit or lack of technical skills.</p>
+                </div>
+                <div class="card solution-card fade-in delay-6">
+                    <h3><i class="fa-solid fa-lightbulb"></i> The Solution</h3>
+                    <p><strong>Orientation & Training:</strong> We will provide hands-on training programs to demonstrate how the new systems make daily tasks easier.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ARCHITECTURE SECTION -->
+        <section id="architecture" class="section">
+            <div class="hero-card fade-in">
+                <h2>EA Principles</h2>
+                <p>The blueprint of our digital transformation and system relationships.</p>
+            </div>
+
+            <div class="grid-container">
+                <div class="card ris-border hover-card fade-in delay-1">
+                    <span class="tag tag-ris">RIS</span>
+                    <h3>Centralized Data</h3>
+                    <p>All resident records are stored in one central database to ensure consistency.</p>
+                </div>
+                <div class="card dis-border hover-card fade-in delay-2">
+                    <span class="tag tag-dis">DIS</span>
+                    <h3>Unified Processing</h3>
+                    <p>Documents are only issued after validating data from the centralized RIS database.</p>
+                </div>
+                <div class="card irs-border hover-card fade-in delay-3">
+                    <span class="tag tag-irs">IRS</span>
+                    <h3>Integrated Incidents</h3>
+                    <p>Incident reports are linked to verified resident profiles.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SYSTEMS DEMO SECTION -->
+        <section id="systems" class="section">
+            
+            <div class="system-tabs fade-in">
+                <div class="sys-tab active-sys" onclick="switchSys('ris')" id="tab-ris">
+                    <i class="fa-solid fa-users"></i> Residents (RIS)
+                </div>
+                <div class="sys-tab" onclick="switchSys('dis')" id="tab-dis">
+                    <i class="fa-solid fa-file-contract"></i> Documents (DIS)
+                </div>
+                <div class="sys-tab" onclick="switchSys('irs')" id="tab-irs">
+                    <i class="fa-solid fa-gavel"></i> Incidents (IRS)
+                </div>
+            </div>
+
+            <!-- MODULE 1: RIS -->
+            <div id="module-ris" class="sys-module fade-in">
+                <div class="split-layout">
+                    <div class="card form-card">
+                        <h3>Register Resident</h3>
+                        <form id="form-ris">
+                            <label>Full Name</label>
+                            <input type="text" id="ris-name" placeholder="e.g. Juan Dela Cruz" required>
+                            <label>Household ID</label>
+                            <input type="text" id="ris-hhid" placeholder="e.g. HH-001" required>
+                            <label>Address</label>
+                            <input type="text" id="ris-address" placeholder="e.g. Purok 1" required>
+                            <button type="submit" class="submit-btn btn-primary">Save Record</button>
+                        </form>
+                    </div>
+                    <div class="card table-card">
+                        <h3>Database Records</h3>
+                        <div class="table-wrapper">
+                            <table id="table-ris">
+                                <thead><tr><th>ID</th><th>Name</th><th>Address</th></tr></thead>
+                                <tbody id="ris-tbody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MODULE 2: DIS (With PDF) -->
+            <div id="module-dis" class="sys-module hidden-module fade-in">
+                <div class="split-layout">
+                    <div class="card form-card">
+                        <h3>Issue Document</h3>
+                        <form id="form-dis">
+                            <label>Select Resident</label>
+                            <select id="dis-select-resident" required><option value="">-- Select --</option></select>
+                            <label>Document Type</label>
+                            <select id="dis-type">
+                                <option>Barangay Clearance</option>
+                                <option>Certificate of Indigency</option>
+                                <option>Residency Certificate</option>
+                            </select>
+                            <button type="submit" class="submit-btn btn-info"><i class="fa-solid fa-file-pdf"></i> Generate & Download PDF</button>
+                        </form>
+                    </div>
+                    <div class="card table-card">
+                        <h3>Issued History</h3>
+                        <div class="table-wrapper">
+                            <table id="table-dis">
+                                <thead><tr><th>Doc ID</th><th>Recipient</th><th>Type</th></tr></thead>
+                                <tbody id="dis-tbody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MODULE 3: IRS (With PDF) -->
+            <div id="module-irs" class="sys-module hidden-module fade-in">
+                <div class="split-layout">
+                    <div class="card form-card">
+                        <h3>File Incident</h3>
+                        <form id="form-irs">
+                            <label>Complainant</label>
+                            <select id="irs-select-complainant" required><option value="">-- Select --</option></select>
+                            <label>Incident Type</label>
+                            <select id="irs-type">
+                                <option>Dispute</option>
+                                <option>Noise Complaint</option>
+                                <option>Theft/Robbery</option>
+                            </select>
+                            <button type="submit" class="submit-btn btn-danger"><i class="fa-solid fa-file-pdf"></i> File Report & Download PDF</button>
+                        </form>
+                    </div>
+                    <div class="card table-card">
+                        <h3>Incident Blotter</h3>
+                        <div class="table-wrapper">
+                            <table id="table-irs">
+                                <thead><tr><th>Case ID</th><th>Complainant</th><th>Type</th></tr></thead>
+                                <tbody id="irs-tbody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- JS Link -->
+    <script src="script.js"></script>
+</body>
+</html>
